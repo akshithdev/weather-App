@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Importing icons-->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+        
+</head>
+<body>
+    <main class = "main-container">
+        <header class="input-container">
+            <input class = "city-name" placeholder="Search city" type="text">
+            <button class="search-btn">
+                <span class="material-symbols-outlined">
+                    search
+                </span>
+            </button>        
+        </header>
+        <section class="wheather-info" style="display:none">
+            <div class="location-date-container">
+                <div class="location">
+                    <span class="material-symbols-outlined">location_on</span>
+                    <h4 class="country-txt">Hyderabad</h4>
+                </div>
+                <h5 class="current-date-txt reguler-txt">Wed, 23 July</h5>
+            </div>
+
+            <div class="wheather-summary-container">
+                <img src="/assets/weather/clouds.svg" alt="" class="wheather-summer-img">
+                <div class="wheather-summary-info">
+                    <h1 class="temp-txt">29 °C</h1>
+                    <h3 class="condition-txt reguler-txt">Clouds</h3>
+                </div>
+            </div>
+            <div class="wheather-conditions-container">
+                <div class="condition-item">
+                    <span class="material-symbols-outlined">
+                        water_drop
+                    </span>
+                    <div class="condition-info">
+                        <h5 class="reguler-txt">Humidity</h5>
+                        <h5 class="humidity-value">55%</h5>
+                    </div>
+                </div>
+
+                <div class="condition-item">
+                    <span class="material-symbols-outlined">
+                        air
+                    </span>
+                    <div class="condition-info">
+                        <h5 class="reguler-txt">Wind speed</h5>
+                        <h5 class="humidity-value">2 M/s</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="forcast-items-container">
+                <div class="forcast-item">
+                    <h5 class="forcast-item-data"> 23 July</h5>
+                    <img src="/assets/weather/thunderstorm.svg" class="forcast-item-img">
+                    <h5 class="forecast-item-temp">29 °C</h5>
+                </div>
+                <div class="forcast-item">
+                    <h5 class="forcast-item-data"> 23 July</h5>
+                    <img src="/assets/weather/thunderstorm.svg" class="forcast-item-img">
+                    <h5 class="forecast-item-temp">29 °C</h5>
+                </div>
+                <div class="forcast-item">
+                    <h5 class="forcast-item-data"> 23 July</h5>
+                    <img src="/assets/weather/thunderstorm.svg" class="forcast-item-img">
+                    <h5 class="forecast-item-temp">29 °C</h5>
+                </div>
+                <div class="forcast-item">
+                    <h5 class="forcast-item-data"> 23 July</h5>
+                    <img src="/assets/weather/thunderstorm.svg" class="forcast-item-img">
+                    <h5 class="forecast-item-temp">29 °C</h5>
+                </div>
+            </div>
+        </section>
+        <section class="search-city section-message ">
+            <!-- <img src="/assets/message/search-city.png" class="message-img"> -->
+            <div>
+                <h1>Search City</h1>
+                <h4 class="regular-txt">
+                    Find out the weather conditions of the city
+                </h4>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

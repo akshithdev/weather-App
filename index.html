@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="weather-app">
+        <div class="search-container">
+            <input type="text" id="city-input" placeholder="Search City">
+            <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+
+        <div class="weather-info">
+            <div class="location-date">
+                <p class="location"><i class="fa-solid fa-location-dot"></i> <span id="city-name"></span></p>
+                <p class="date" id="current-date"></p>
+            </div>
+
+            <div class="current-weather">
+                <img src="" alt="Weather Icon" id="weather-icon" class="weather-icon">
+                <div class="temperature-details">
+                    <p class="temperature"><span id="temp"></span>°C</p>
+                    <p class="description" id="weather-desc"></p>
+                </div>
+            </div>
+
+            <div class="details">
+                <div class="humidity">
+                    <i class="fa-solid fa-droplet"></i>
+                    <div>
+                        <p>Humidity</p>
+                        <p id="humidity-val"></p>
+                    </div>
+                </div>
+                <div class="wind">
+                    <i class="fa-solid fa-wind"></i>
+                    <div>
+                        <p>Wind Speed</p>
+                        <p id="wind-speed"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="forecast-container">
+            <!-- Forecast will be injected here by JS -->
+        </div>
+         <div class="error-message" style="display: none;">City not found. Please try again.</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
